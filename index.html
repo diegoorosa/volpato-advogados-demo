@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jorge Volpato Jr Advogados — Advocacia em Tubarão/SC | Prévia de site</title>
+<meta name="description" content="Advocacia em Tubarão — trabalhista, civil e previdenciário, com atendimento direto.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--accent:#1e3a5f;--accent-dark:#0f2440;--accent-soft:#dbeafe;--wa:#1da851;--wa-dark:#157a3c;--bg:#f3f3f0;--surface:#fff;--surface-2:#ececea;--ink:#191b1e;--muted:#5a5e63;--line:#dddcd6;--dark:#141518;--dark-2:#1e2023;--star:#f5a800;--demo-bg:#ffd23e;--demo-ink:#221c00;--shadow:0 10px 30px rgba(20,21,24,.10);--radius:14px}
+@media(prefers-color-scheme:dark){:root{--bg:#101112;--surface:#1a1b1e;--surface-2:#232529;--ink:#f2f1ec;--muted:#a7abb2;--line:#303237;--shadow:0 10px 30px rgba(0,0,0,.45)}}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px;padding-bottom:84px}
+@media(min-width:760px){body{padding-bottom:0}}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin:0 auto}
+h1,h2,.cond{font-weight:800;letter-spacing:-.01em;text-transform:uppercase}
+h2{font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.08;margin:0 0 .35em}
+.section{padding:52px 0}
+.section-head p{color:var(--muted);margin:0;max-width:58ch}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.kicker::before{content:"";width:26px;height:3px;background:var(--accent);border-radius:2px}
+.previa{background:var(--demo-bg);color:var(--demo-ink);text-align:center;font-weight:700;font-size:.85rem;padding:.55rem 1rem;letter-spacing:.03em}
+.previa strong{text-transform:uppercase;letter-spacing:.08em}
+.topbar{position:sticky;top:0;z-index:50;background:var(--surface);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;letter-spacing:-.01em;text-decoration:none;text-transform:uppercase;white-space:nowrap}
+.brand-mark{width:38px;height:38px;border-radius:10px;background:var(--accent);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:1.15rem;flex:none}
+.topnav{display:flex;gap:20px;margin-left:auto;font-weight:600;font-size:.95rem}
+.topnav a{text-decoration:none;color:var(--muted)}
+.topnav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--wa);color:#fff;font-weight:800;text-decoration:none;padding:.9rem 1.7rem;border-radius:999px;font-size:1.02rem;border:0;cursor:pointer;box-shadow:0 6px 18px rgba(29,168,81,.35)}
+.btn:hover{background:var(--wa-dark)}
+.btn.small{padding:.55rem 1.1rem;font-size:.92rem}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--ink)}
+@media(max-width:860px){.topnav{display:none}}
+.hero{background:radial-gradient(1000px 480px at 85% -10%,var(--accent-soft),transparent 60%),linear-gradient(180deg,var(--dark) 0%,var(--dark-2) 100%);color:#fff;padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:28px}}
+.hero .tag{display:inline-block;background:var(--accent);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(2.5rem,7vw,4.2rem);line-height:.98;margin:0}
+.hero h1 span{color:var(--accent)}
+.hero .sub{color:#c7d2de;margin-top:.9rem;font-size:1.12rem;max-width:52ch}
+.hero .rating{margin-top:1.2rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:1.05rem}
+.hero .rating .stars{color:var(--star);font-size:1.35rem;letter-spacing:.08em}
+.hero .rating strong{font-size:1.3rem}
+.hero .rating .sep{color:#7d8590}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:1.5rem}
+.hero-cta .btn.ghost{color:#fff;border-color:#4b5563}
+.hero-cta .btn.ghost:hover{border-color:#fff}
+.hero-meta{margin-top:1.3rem;color:#c7d2de;font-size:.98rem;display:flex;flex-wrap:wrap;gap:6px 18px}
+.hero-meta b{color:#fff}
+.status{display:inline-flex;align-items:center;gap:7px;font-weight:800;padding:.3rem .8rem;border-radius:999px;font-size:.88rem}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.status.open{background:#dcfce7;color:#166534}
+.status.closed{background:#fee2e2;color:#991b1b}
+.trust{background:var(--surface);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding-top:20px;padding-bottom:20px}
+@media(max-width:760px){.trust .wrap{grid-template-columns:repeat(2,1fr)}}
+.trust-item{display:flex;gap:11px;align-items:flex-start}
+.trust-item .ic{width:40px;height:40px;flex:none;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center}
+.trust-item .ic svg{width:21px;height:21px}
+.trust-item b{display:block;font-size:1.02rem;line-height:1.25}
+.trust-item span{color:var(--muted);font-size:.88rem;line-height:1.3;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:26px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.3rem;box-shadow:var(--shadow)}
+.card .ic{width:46px;height:46px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:.9rem}
+.card .ic svg{width:24px;height:24px}
+.card h3{font-size:1.12rem;margin-bottom:.35rem;text-transform:none;letter-spacing:0}
+.card p{color:var(--muted);font-size:.96rem}
+.card .cta-link{display:inline-block;margin-top:.7rem;font-weight:700;color:var(--accent);text-decoration:none;font-size:.95rem}
+.card.cta{background:var(--dark);color:#fff;border-color:var(--dark)}
+.card.cta p{color:#c7d2de}
+.card.cta h3{color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;box-shadow:var(--shadow)}
+.step .num{position:absolute;top:1.1rem;right:1.2rem;font-size:2.6rem;font-weight:800;color:var(--accent-soft);line-height:1}
+.step h3{font-size:1.12rem;margin-bottom:.35rem;text-transform:none;letter-spacing:0}
+.step p{color:var(--muted);font-size:.96rem}
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:26px}
+@media(max-width:760px){.why-grid{grid-template-columns:1fr}}
+.why-item{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.why-item .ic{width:44px;height:44px;flex:none;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center}
+.why-item .ic svg{width:22px;height:22px}
+.why-item h3{font-size:1.08rem;margin-bottom:.25rem;text-transform:none;letter-spacing:0}
+.why-item p{color:var(--muted);font-size:.95rem}
+.note{color:var(--muted);font-size:.9rem;margin-top:14px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+@media(max-width:860px){.info{grid-template-columns:1fr}}
+.info .card p{margin:.3rem 0}
+.info .card strong{color:var(--ink)}
+a.maplink{color:var(--accent);font-weight:700;text-decoration:none}
+.hours{width:100%;border-collapse:collapse;margin-top:.4rem}
+.hours td{padding:.32rem 0;border-bottom:1px dashed var(--line);font-size:.96rem}
+.hours td:last-child{text-align:right;font-weight:700}
+.cta-band{background:var(--accent);color:#fff;border-radius:20px;padding:40px 32px;text-align:center;margin-top:52px}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.9);max-width:56ch;margin:0 auto 1.4rem}
+.cta-band .btn{background:#fff;color:#166534;box-shadow:none}
+.cta-band .btn:hover{background:#e8f5e9}
+footer{background:var(--dark);color:#94a3b8;padding:44px 0 28px;font-size:.92rem}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.6rem;text-transform:uppercase;letter-spacing:.06em}
+footer strong{color:#e2e8f0}
+footer p{margin:.3rem 0}
+footer .fine{border-top:1px solid #2b2f36;margin-top:28px;padding-top:18px;font-size:.85rem;color:#7d8590}
+.sticky-wa{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--surface);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none}
+.sticky-wa .btn{width:100%}
+@media(max-width:760px){.sticky-wa{display:block}}
+.hero-art{border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);min-height:280px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;text-align:center;padding:32px}
+.hero-art .mono{font-size:4rem;font-weight:800;line-height:1;letter-spacing:-.02em}
+.hero-art .art-ic{width:58px;height:58px;opacity:.95}
+.hero-art .art-ic svg{width:58px;height:58px}
+.hero-art p{font-size:1.02rem;opacity:.93;max-width:30ch;margin:0}
+.hero h1 span{color:#8fb8e8}
+</style>
+</head>
+<body>
+<div class="previa"><strong>Prévia</strong> &bull; Este é um site demonstrativo, criado como modelo para o Jorge Volpato Jr Advogados conhecer o formato. Ainda não é o site oficial.</div>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="#top"><span class="brand-mark">JV</span><span>Jorge Volpato Jr</span></a>
+  <nav class="topnav"><a href="#servicos">Serviços</a><a href="#como-funciona">Como funciona</a><a href="#local">Localização</a></nav>
+  <a class="btn small" style="margin-left:auto" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="tag">Advocacia &bull; Tubarão/SC</span>
+    <h1>JORGE VOLPATO <span>JR</span></h1>
+    <p class="sub">Advocacia em Tubarão — trabalhista, civil e previdenciário, com atendimento direto e próximo do seu caso.</p>
+    <div class="hero-rating"><span class="stars">★★★★★</span><strong>5,0</strong><span class="sep">no Google</span><span>&bull; 4 avaliações</span></div>
+    <div style="margin-top:1.2rem"><span id="status" class="status open">Consultando horário&hellip;</span></div>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn ghost" href="#servicos">Ver serviços</a>
+    </div>
+    <div class="hero-meta"><span>Tubarão/SC</span><span><b>(48) 3632-4378 / (48) 99179-0203</b></span></div>
+  </div>
+  <div class="hero-art"><div class="mono">JV</div><div class="art-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M8 21h8"/><path d="M5 7h14"/><path d="M7 7l-3 6a3.5 3.5 0 0 0 6 0L7 7z"/><path d="M17 7l-3 6a3.5 3.5 0 0 0 6 0l-3-6z"/></svg></div><p>Advocacia trabalhista, civil e previdenciária.</p></div>
+</div></section>
+<div class="trust"><div class="wrap">
+  <div class="trust-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div><b>5,0 no Google</b><span>4 avaliações de clientes</span></div></div><div class="trust-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M8 21h8"/><path d="M5 7h14"/><path d="M7 7l-3 6a3.5 3.5 0 0 0 6 0L7 7z"/><path d="M17 7l-3 6a3.5 3.5 0 0 0 6 0l-3-6z"/></svg></div><div><b>Direito do Trabalho</b><span>Defesa do trabalhador</span></div></div><div class="trust-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><b>Direito Previdenciário</b><span>Análise, planejamento e revisão de benefício</span></div></div><div class="trust-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>Tubarão/SC</b><span>R. Cel. Cabral, 54 – Sala 04</span></div></div>
+</div></div>
+<main class="wrap">
+  <section class="section" id="servicos">
+    <div class="section-head"><span class="kicker">Serviços</span><h2>O que o Jorge Volpato Jr faz</h2><p>Os principais serviços. Para saber valores e disponibilidade, chama no WhatsApp.</p></div>
+    <div class="grid"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div><h3>Direito do Trabalho</h3><p>Verbas rescisórias, horas extras, FGTS e defesa do trabalhador.</p><a class="cta-link" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Consultar pelo WhatsApp &rarr;</a></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div><h3>Direito Civil</h3><p>Contratos, indenizações e questões cíveis.</p><a class="cta-link" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Consultar pelo WhatsApp &rarr;</a></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><h3>Análise Previdenciária</h3><p>Análise do seu histórico no INSS e dos benefícios a que você tem direito.</p><a class="cta-link" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Consultar pelo WhatsApp &rarr;</a></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div><h3>Planejamento Previdenciário</h3><p>Planejamento para se aposentar no melhor momento e com o melhor valor.</p><a class="cta-link" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Consultar pelo WhatsApp &rarr;</a></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div><h3>Revisão de Benefício</h3><p>Revisão de aposentadoria e de benefícios do INSS.</p><a class="cta-link" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Consultar pelo WhatsApp &rarr;</a></div><div class="card cta"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div><h3>Quer conversar com o advogado?</h3><p>Chama no WhatsApp e fala direto com o Jorge Volpato Jr Advogados.</p><a class="btn small" style="margin-top:.9rem" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div>
+  </section>
+  <section class="section" id="como-funciona">
+    <div class="section-head"><span class="kicker">Como funciona</span><h2>Simples, do primeiro contato à entrega</h2></div>
+    <div class="steps"><div class="step"><span class="num">1</span><h3>Chama no WhatsApp</h3><p>Conta o seu caso pelo número (48) 99179-0203.</p></div><div class="step"><span class="num">2</span><h3>Recebe a orientação</h3><p>O advogado analisa o caso e explica os próximos passos.</p></div><div class="step"><span class="num">3</span><h3>Acompanhamento direto</h3><p>Atendimento direto com o advogado.</p></div></div>
+  </section>
+  <section class="section">
+    <div class="section-head"><span class="kicker">Por que escolher</span><h2>Por que o Jorge Volpato Jr</h2></div>
+    <div class="why-grid"><div class="why-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div><h3>5,0 no Google</h3><p>Avaliação máxima no Google, com 4 avaliações.</p></div></div><div class="why-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M8 21h8"/><path d="M5 7h14"/><path d="M7 7l-3 6a3.5 3.5 0 0 0 6 0L7 7z"/><path d="M17 7l-3 6a3.5 3.5 0 0 0 6 0l-3-6z"/></svg></div><div><h3>Trabalhista, civil e previdenciário</h3><p>Do contencioso à orientação preventiva.</p></div></div><div class="why-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div><div><h3>Atendimento direto</h3><p>Você fala direto com o advogado, sem intermediários.</p></div></div><div class="why-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><h3>Tubarão/SC</h3><p>Escritório na R. Cel. Cabral, 54 – Sala 04.</p></div></div></div>
+  </section>
+  <section class="section" id="local">
+    <div class="section-head"><span class="kicker">Localização e horários</span><h2>Fala com a gente</h2></div>
+    <div class="info">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><h3>Endereço</h3><p>R. Cel. Cabral, 54 – Sala 04<br>Tubarão/SC</p><p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=-28.48277,-49.007986" target="_blank" rel="noopener">Como chegar &rarr;</a></p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><h3>Horário</h3><p><span id="status2" class="status open">Consultando horário&hellip;</span></p><p>Seg a sex: 8h às 12h e 13h30 às 18h</p><p class="note">Horários conforme o perfil da empresa no Google. Em feriados, confirme pelo WhatsApp.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><h3>Contato</h3><p>WhatsApp: <strong>(48) 99179-0203</strong></p><p>Telefone: <strong>(48) 3632-4378</strong></p><p><a href="mailto:volpato@netuno.com.br">volpato@netuno.com.br</a></p><p>Instagram: <strong>@jorgevolpatojradvogados</strong></p><p><a class="btn small" style="margin-top:.6rem" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div>
+    </div>
+    <div class="cta-band"><h2>Precisa de um advogado em Tubarão?</h2><p>Chama o Jorge Volpato Jr Advogados no WhatsApp, conta o seu caso e receba a orientação.</p><a class="btn" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">(48) 99179-0203 — Chamar agora</a></div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <div class="cols">
+    <div><h4>Jorge Volpato Jr Advogados</h4><p>Advocacia em Tubarão/SC.</p><p>R. Cel. Cabral, 54 – Sala 04, Tubarão/SC</p><p><a href="mailto:volpato@netuno.com.br">volpato@netuno.com.br</a></p></div>
+    <div><h4>Contato</h4><p>WhatsApp: <strong>(48) 99179-0203</strong></p><p>Telefone: <strong>(48) 3632-4378</strong></p></div>
+    <div><h4>Horário</h4><p>Seg a sex: 8h às 12h e 13h30 às 18h</p></div>
+  </div>
+  <div class="fine"><p>Página demonstrativa (prévia). Modelo de site criado para apresentação ao Jorge Volpato Jr Advogados — ainda não é o site oficial. Endereço, telefone, horários e avaliação são os dados públicos do perfil da empresa no Google.</p></div>
+  <p style="margin-top:1.2rem"><a class="btn small" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Chamar no WhatsApp</a></p>
+</div></footer>
+<div class="sticky-wa"><a class="btn" href="https://wa.me/5548991790203?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<script>var HOURS={"0": [], "1": [[8, 12], [13.5, 18]], "2": [[8, 12], [13.5, 18]], "3": [[8, 12], [13.5, 18]], "4": [[8, 12], [13.5, 18]], "5": [[8, 12], [13.5, 18]], "6": []};function isOpen(){var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60;var l=HOURS[d]||[];for(var i=0;i<l.length;i++){if(h>=l[i][0]&&h<l[i][1])return true}return false}function upd(){var o=isOpen(),t=o?"Aberto agora":"Fechado agora",cl=o?"status open":"status closed";var a=document.getElementById("status");if(a){a.textContent=t;a.className=cl}var b=document.getElementById("status2");if(b){b.textContent=t;b.className=cl}}upd();setInterval(upd,60000);</script>
+</body>
+</html>
